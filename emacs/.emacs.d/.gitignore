@@ -1,0 +1,39 @@
+# Ignore compiled files
+*.elc
+
+# Ignore package directories
+elpa/
+straight/
+elpaca/
+.cache/
+
+# Ignore auto-save and backup files
+auto-save-list/
+saves/
+*~
+\#*\#
+.\#*
+
+# Ignore Emacs desktop and customization files
+custom.el
+.emacs.desktop
+.emacs.desktop.lock
+
+# Ignore LSP-specific caches and runtimes
+.lsp-session-v1
+.lsp-session-v2
+eclipse.jdt.ls/
+workspace/
+.recommenders/
+.metadata/
+
+# Ignore projectile files
+.projectile
+projectile-bookmarks.eld
+
+# Ignore temporary/cache dirs
+eln-cache/
+tramp
+
+# Ignore macOS metadata
+.DS_Store
